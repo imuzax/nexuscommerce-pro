@@ -2,10 +2,16 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::inertia('/', 'welcome')->name('home');
+Route::get('/dashboard', function () {
+    $user = auth()->user();
 
-Route::middleware(['auth', 'verified'])->group(function () {
-    Route::inertia('dashboard', 'dashboard')->name('dashboard');
-});
+    if ($user && in_array($user->role, ['admin', 'staff'], true)) {
+        return redirect()->route('admin.dashboard');
+    }
 
+    return redirect()->route('account.index');
+})->middleware(['auth'])->name('dashboard');
+
+require __DIR__.'/store.php';
+require __DIR__.'/admin.php';
 require __DIR__.'/settings.php';

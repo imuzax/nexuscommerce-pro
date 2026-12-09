@@ -1,5 +1,19 @@
-import { Link } from '@inertiajs/react';
-import { BookOpen, FolderGit2, LayoutGrid } from 'lucide-react';
+import { Link, usePage } from '@inertiajs/react';
+import {
+    Boxes,
+    Image,
+    LayoutGrid,
+    MessageSquare,
+    Package,
+    Settings,
+    ShoppingBag,
+    Star,
+    Tag,
+    Ticket,
+    Users,
+    Video,
+    Warehouse,
+} from 'lucide-react';
 import AppLogo from '@/components/app-logo';
 import { NavFooter } from '@/components/nav-footer';
 import { NavMain } from '@/components/nav-main';
@@ -13,51 +27,56 @@ import {
     SidebarMenuButton,
     SidebarMenuItem,
 } from '@/components/ui/sidebar';
-import { dashboard } from '@/routes';
 import type { NavItem } from '@/types';
 
-const mainNavItems: NavItem[] = [
-    {
-        title: 'Dashboard',
-        href: dashboard(),
-        icon: LayoutGrid,
-    },
+const catalog: NavItem[] = [
+    { title: 'Dashboard', href: '/admin', icon: LayoutGrid },
+    { title: 'Products', href: '/admin/products', icon: Package },
+    { title: 'Categories', href: '/admin/categories', icon: Boxes },
+    { title: 'Brands', href: '/admin/brands', icon: Tag },
+    { title: 'Collections', href: '/admin/collections', icon: Warehouse },
+    { title: 'Orders', href: '/admin/orders', icon: ShoppingBag },
+    { title: 'Customers', href: '/admin/customers', icon: Users },
+    { title: 'Coupons', href: '/admin/coupons', icon: Ticket },
+    { title: 'Reviews', href: '/admin/reviews', icon: Star },
+    { title: 'Banners', href: '/admin/banners', icon: Image },
+    { title: 'Reels', href: '/admin/reels', icon: Video },
+    { title: 'Bulk inquiries', href: '/admin/inquiries', icon: MessageSquare },
+    { title: 'Messages', href: '/admin/messages', icon: MessageSquare },
+    { title: 'Pages', href: '/admin/pages', icon: LayoutGrid },
+    { title: 'Homepage', href: '/admin/homepage', icon: LayoutGrid },
 ];
 
-const footerNavItems: NavItem[] = [
-    {
-        title: 'Repository',
-        href: 'https://github.com/laravel/react-starter-kit',
-        icon: FolderGit2,
-    },
-    {
-        title: 'Documentation',
-        href: 'https://laravel.com/docs/starter-kits#react',
-        icon: BookOpen,
-    },
+const adminOnly: NavItem[] = [
+    { title: 'Settings', href: '/admin/settings', icon: Settings },
+    { title: 'Team', href: '/admin/team', icon: Users },
 ];
 
 export function AppSidebar() {
+    const { auth } = usePage().props;
+    const role = auth.user?.role;
+    const items = role === 'admin' || role === 'staff'
+        ? [...catalog, ...(role === 'admin' ? adminOnly : [])]
+        : [{ title: 'My account', href: '/account', icon: Users }];
+
     return (
         <Sidebar collapsible="icon" variant="inset">
             <SidebarHeader>
                 <SidebarMenu>
                     <SidebarMenuItem>
                         <SidebarMenuButton size="lg" asChild>
-                            <Link href={dashboard()} prefetch>
+                            <Link href={role === 'admin' || role === 'staff' ? '/admin' : '/'} prefetch>
                                 <AppLogo />
                             </Link>
                         </SidebarMenuButton>
                     </SidebarMenuItem>
                 </SidebarMenu>
             </SidebarHeader>
-
             <SidebarContent>
-                <NavMain items={mainNavItems} />
+                <NavMain items={items} />
             </SidebarContent>
-
             <SidebarFooter>
-                <NavFooter items={footerNavItems} className="mt-auto" />
+                <NavFooter items={[{ title: 'View store', href: '/', icon: ShoppingBag }]} className="mt-auto" />
                 <NavUser />
             </SidebarFooter>
         </Sidebar>
