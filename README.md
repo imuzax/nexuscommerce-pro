@@ -10,48 +10,78 @@
 
 ---
 
-## Screenshots
+## Page-by-Page Visual Walkthrough (Full Page + Screen Size)
 
-### Storefront Hero (Desktop Screen)
-![NexusCommerce Pro Hero Screen](docs/screenshots/home-screen.png)
+Every page below shows the **Full-Page Capture** first (complete vertical scroll from header to footer), followed by the **Desktop Screen-Size Capture (`1440×900`)**.
 
-### Product Catalog & Multi-Filter Search (Desktop Screen)
-![NexusCommerce Pro Catalog Screen](docs/screenshots/catalog-screen.png)
+### 1. Storefront Home (`/`)
+Full-bleed hero slider with coupon callout, circular department shortcuts, *What people are buying* grid, room spotlights, festive collection section, video reels showcase, new arrivals, discounted picks, and verified buyer testimonials.
 
-### Admin Dashboard (`/admin`)
+**Full Page (`1440×6713`):**
+![NexusCommerce Pro Home Full Page](docs/screenshots/home-full.png)
+
+**Screen Size (`1440×900`):**
+![NexusCommerce Pro Home Screen Size](docs/screenshots/home-screen.png)
+
+---
+
+### 2. All Products Catalog (`/products`)
+Complete 37-item catalog with keyword search, department & house filters, sort dropdown, `Min ₹` / `Max ₹` price range, and stock filter.
+
+**Full Page (`1440×5927`):**
+![NexusCommerce Pro Catalog Full Page](docs/screenshots/catalog-full.png)
+
+**Screen Size (`1440×900`):**
+![NexusCommerce Pro Catalog Screen Size](docs/screenshots/catalog-screen.png)
+
+---
+
+### 3. Product Detail Page (`/product/amber-glass-tumblers`)
+Multi-photo carousel with large zoom view, quantity & wishlist controls, *Add to bag* / *Buy now* actions, embedded room video section, 30-day return policy card, buyer reviews, and cross-sell grids.
+
+**Full Page (`1440×4919`):**
+![NexusCommerce Pro Product Detail Full Page](docs/screenshots/product-detail.png)
+
+**Screen Size (`1440×900`):**
+![NexusCommerce Pro Product Detail Screen Size](docs/screenshots/product-detail-screen.png)
+
+---
+
+### 4. Room Collections (`/collections`)
+Room-by-room curated collections (*The Bedroom*, *The Table*, *The Bath*, *The Garden*, etc.) connecting lifestyle editorial photography directly to collection catalogs.
+
+**Full Page (`1440×2280`):**
+![NexusCommerce Pro Collections Full Page](docs/screenshots/collections-full.png)
+
+**Screen Size (`1440×900`):**
+![NexusCommerce Pro Collections Screen Size](docs/screenshots/collections-screen.png)
+
+---
+
+### 5. Admin Dashboard (`/admin`)
+Real-time revenue summary, order counts, customer totals, inquiry/review queues, recent order tracking, and low-stock monitoring.
+
+**Screen Size (`1440×900`):**
 ![NexusCommerce Pro Admin Dashboard](docs/screenshots/admin-dashboard.png)
 
-### Full-Page Previews
+---
 
-<details>
-<summary><strong>Click to view full-page Home, Catalog (37 items), Product Detail & Collections screenshots</strong></summary>
+### 6. Admin Product Management (`/admin/products`)
+Centralized catalog editor for managing inventory, pricing, SKU metadata, categories, and product visibility.
 
-#### Full Home Page (Hero, Category Strip, Bestsellers, Festive Edit, New Arrivals, Reviews)
-![NexusCommerce Pro Full Home](docs/screenshots/home-full.png)
+**Full Page (`1440×1171`):**
+![NexusCommerce Pro Admin Products Full Page](docs/screenshots/admin-products-full.png)
 
-#### Full Catalog (`/products`)
-![NexusCommerce Pro Full Catalog](docs/screenshots/catalog-full.png)
-
-#### Product Detail Page (`/product/amber-glass-tumblers`)
-![NexusCommerce Pro Product Detail](docs/screenshots/product-detail.png)
-
-#### Room Collections (`/collections`)
-![NexusCommerce Pro Collections](docs/screenshots/collections-full.png)
-
-</details>
+**Screen Size (`1440×900`):**
+![NexusCommerce Pro Admin Products Screen Size](docs/screenshots/admin-products-screen.png)
 
 ---
 
 ## Key Features
 
 - **Brand-Level Merchandising:** Hero slider banners, circular department shortcuts, curated room collections, festive highlight sections, video reels, and customer testimonials.
-- **Full E-Commerce Flow:**
-  - Department/brand filtering, keyword search, price range (`Min ₹` / `Max ₹`), sorting, and stock availability filter
-  - Product gallery with lightbox view, variants, stock badges, reviews, and related/similar product carousels
-  - Persistent cart, coupon validation, checkout (COD / UPI / bank transfer), signed order confirmation, customer order history, saved addresses, and wishlist
-- **Complete Admin CMS (`/admin`):**
-  - Manage products, variants, categories, brands, collections, orders, customers, coupons, reviews, banners, reels, bulk inquiries, messages, CMS pages, and homepage sections.
-  - Strict role separation between `admin`, `staff`, and `customer`.
+- **Full E-Commerce Flow:** Department/brand filtering, keyword search, price range, persistent cart, coupon validation, checkout (COD / UPI / bank transfer), signed order confirmation, order history, saved addresses, and wishlist.
+- **Complete Admin CMS (`/admin`):** Manage products, variants, categories, brands, collections, orders, customers, coupons, reviews, banners, reels, bulk inquiries, messages, CMS pages, and homepage sections with strict `admin`, `staff`, and `customer` roles.
 - **Customizable from Admin:** Change store name, logo, palette, banners, copy, and catalog directly from `/admin` without touching code.
 
 ---
@@ -94,8 +124,7 @@ npm run build
 php artisan serve --host=127.0.0.1 --port=8000
 ```
 
-> **PHP Extensions Required:** `iconv`, `intl`, `bcmath`, `pdo_mysql`.  
-> *(For Hostinger or production PHP deployments, PHP 8.3+ is required.)*
+> **PHP Extensions Required:** `iconv`, `intl`, `bcmath`, `pdo_mysql`.
 
 ---
 
@@ -128,7 +157,7 @@ php artisan serve --host=127.0.0.1 --port=8000
 │   ├── store.php           # Storefront & authenticated customer routes
 │   ├── admin.php           # Role-protected admin routes
 │   └── web.php             # Dashboard routing
-└── docs/screenshots/       # Real rendered storefront & admin screenshots
+└── docs/screenshots/       # Real full-page & screen-size screenshots
 ```
 
 ---
