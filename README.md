@@ -10,89 +10,60 @@
 
 ---
 
-## Page-by-Page Visual Walkthrough (Full Page & Screen Size — Side by Side)
+## Screenshots Showcase
 
-> Click any preview below to view the full-resolution `1440px` PNG.
+> Click any thumbnail to open the full-resolution `1440px` screenshot.
 
-### 1. Storefront Home (`/`)
-Full-bleed hero slider with coupon callout, circular department shortcuts, *What people are buying* grid, room spotlights, festive collection section, video reels showcase, new arrivals, discounted picks, and verified buyer testimonials.
-
-<table>
-  <tr>
-    <th align="center">Full Page (1440×6713)</th>
-    <th align="center">Screen Size (1440×900)</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/home-full.png" alt="NexusCommerce Pro Home Full Page" width="220" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/home-screen.png" alt="NexusCommerce Pro Home Screen Size" width="420" /></td>
-  </tr>
-</table>
-
----
-
-### 2. All Products Catalog (`/products`)
-Complete 37-item catalog with keyword search, department & house filters, sort dropdown, `Min ₹` / `Max ₹` price range, and stock filter.
+### 1. Full-Page Previews (All Pages Side by Side)
 
 <table>
   <tr>
-    <th align="center">Full Page (1440×5927)</th>
-    <th align="center">Screen Size (1440×900)</th>
+    <th align="center">Home (1440×6713)</th>
+    <th align="center">Catalog (1440×5927)</th>
+    <th align="center">Product Detail (1440×4919)</th>
+    <th align="center">Collections (1440×2280)</th>
+    <th align="center">Admin Products (1440×1171)</th>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/catalog-full.png" alt="NexusCommerce Pro Catalog Full Page" width="220" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/catalog-screen.png" alt="NexusCommerce Pro Catalog Screen Size" width="420" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/home-full.png" alt="Nexus Home Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-full.png" alt="Nexus Catalog Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail.png" alt="Nexus Product Detail Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-full.png" alt="Nexus Collections Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-full.png" alt="Nexus Admin Products Full Page" width="175" /></td>
   </tr>
 </table>
 
----
-
-### 3. Product Detail Page (`/product/amber-glass-tumblers`)
-Multi-photo carousel with large zoom view, quantity & wishlist controls, *Add to bag* / *Buy now* actions, embedded room video section, 30-day return policy card, buyer reviews, and cross-sell grids.
+### 2. Screen-Size Previews (`1440×900`)
 
 <table>
   <tr>
-    <th align="center">Full Page (1440×4919)</th>
-    <th align="center">Screen Size (1440×900)</th>
+    <th align="center">Storefront Home (<code>/</code>)</th>
+    <th align="center">All Products (<code>/products</code>)</th>
+    <th align="center">Product Detail (<code>/product/...</code>)</th>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/product-detail.png" alt="NexusCommerce Pro Product Detail Full Page" width="220" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/product-detail-screen.png" alt="NexusCommerce Pro Product Detail Screen Size" width="420" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/home-screen.png" alt="Nexus Home Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-screen.png" alt="Nexus Catalog Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail-screen.png" alt="Nexus Product Detail Screen" width="280" /></td>
+  </tr>
+  <tr>
+    <th align="center">Collections (<code>/collections</code>)</th>
+    <th align="center">Admin Dashboard (<code>/admin</code>)</th>
+    <th align="center">Admin Products (<code>/admin/products</code>)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-screen.png" alt="Nexus Collections Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-dashboard.png" alt="Nexus Admin Dashboard Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-screen.png" alt="Nexus Admin Products Screen" width="280" /></td>
   </tr>
 </table>
 
----
-
-### 4. Room Collections (`/collections`)
-Room-by-room curated collections (*The Bedroom*, *The Table*, *The Bath*, *The Garden*, etc.) connecting lifestyle editorial photography directly to collection catalogs.
-
-<table>
-  <tr>
-    <th align="center">Full Page (1440×2280)</th>
-    <th align="center">Screen Size (1440×900)</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/collections-full.png" alt="NexusCommerce Pro Collections Full Page" width="260" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/collections-screen.png" alt="NexusCommerce Pro Collections Screen Size" width="420" /></td>
-  </tr>
-</table>
-
----
-
-### 5. Admin Panel (`/admin` & `/admin/products`)
-Real-time revenue summary, order counts, customer totals, inquiry/review queues, low-stock monitoring, and centralized product catalog management.
-
-<table>
-  <tr>
-    <th align="center">Admin Dashboard (1440×900)</th>
-    <th align="center">Admin Products Full (1440×1171)</th>
-    <th align="center">Admin Products Screen (1440×900)</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/admin-dashboard.png" alt="NexusCommerce Pro Admin Dashboard" width="280" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/admin-products-full.png" alt="NexusCommerce Pro Admin Products Full" width="240" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/admin-products-screen.png" alt="NexusCommerce Pro Admin Products Screen" width="280" /></td>
-  </tr>
-</table>
+### Page Breakdown
+- **Home (`/`):** Full-bleed hero slider with coupon callout, circular department shortcuts, *What people are buying*, room spotlights, festive collection section, video reels showcase, new arrivals, discounted picks, and buyer testimonials.
+- **Catalog (`/products`):** Complete 37-item catalog with keyword search, department & house filters, sort dropdown, `Min ₹` / `Max ₹` price range, and stock filter.
+- **Product Detail (`/product/{slug}`):** Multi-photo carousel with large zoom view, quantity & wishlist controls, *Add to bag* / *Buy now* actions, room video section, 30-day return policy card, buyer reviews, and cross-sell grids.
+- **Collections (`/collections`):** Room-by-room curated collections (*The Bedroom*, *The Table*, *The Bath*, *The Garden*) linking directly to filtered catalogs.
+- **Admin Dashboard & Products (`/admin`, `/admin/products`):** Revenue summary, order counts, customer totals, inquiry/review queues, low-stock monitoring, and centralized catalog editor.
 
 ---
 
